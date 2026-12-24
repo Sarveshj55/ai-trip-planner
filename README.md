@@ -18,8 +18,8 @@ One person usually plans the trip for the whole group: they compare flights and 
 2. Answer the questions: `From Delhi`, `10 to 14 Feb`, `20000 each`.
 3. Press **Make my plan** and compare the four packages.
 4. Choose one. In the live plan, swap the flight, hotel or cab, or add and remove stops.
-5. Press **Share with friends** and see what friends see.
-6. Go to **Payment** once the group has replied.
+5. Press **Share with friends**, then **Show samples** to fill in the friends' replies.
+6. Continue to **Payment**, where each person can pay or one person can pay for all.
 
 To see what happens when something goes wrong, press **Hi Rahul** at the top right, then **Try a situation**.
 
